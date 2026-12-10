@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vidiwill17 · Club de migajeros</title>
+  <meta name="description" content="Página oficial de Vidiwill17: enlaces, horarios de directos, galería, minijuegos y comunidad. Bienvenido al club de migajeros.">
+  <meta name="theme-color" content="#07060d">
+  <meta property="og:title" content="Vidiwill17 · Club de migajeros">
+  <meta property="og:description" content="Streams de Minecraft y GTA V, comunidad y minijuegos. Entra al club.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307060d'/%3E%3Ctext x='32' y='46' font-size='40' font-weight='900' text-anchor='middle' fill='%2339ff88' font-family='Arial'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="fondo" aria-hidden="true"></div>
+
+  <div class="top">
+    <header class="cabecera">
+      <a class="logo" href="#inicio" aria-label="Ir al inicio">VIDIWILL<span>17</span></a>
+      <button class="xp" id="xpChip" type="button" aria-label="Tu nivel y experiencia">
+        <span class="xp-nivel" id="xpNivel">NIV 1</span>
+        <span class="xp-barra"><span class="xp-relleno" id="xpRelleno"></span></span>
+        <span class="xp-num" id="xpNum">0 XP</span>
+      </button>
+    </header>
+    <nav id="pestanas" class="pestanas" aria-label="Secciones de la página"></nav>
+  </div>
+
+  <main id="vista" tabindex="-1"></main>
+
+  <footer class="pie">
+    <p>© <span id="anio"></span> Vidiwill17 · Hecho con migajas y neón 🍪</p>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem;color:#fff">Necesitas activar JavaScript para ver esta página.</p></noscript>
+
+  <script src="datos.js"></script>
+  <script src="imagenes/personaje/personaje.js"></script>
+  <script src="pestanas/lista.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
